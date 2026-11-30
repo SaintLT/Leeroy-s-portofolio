@@ -1046,7 +1046,7 @@
 <p class="hi">Hello, I’m Leeroy</p>
 <h1>Computer Scientist,<br><span class="glow">Software Developer & Engineer</span></h1>
 <p style="margin-top:18px">I develop practical software solutions and apply my knowledge of programming, networking, Linux and cybersecurity to real-world projects.</p>
-<div class="cta"><button class="btn" id="cvv" type="button">View CV</button><a class="btn ghost" href="https://saintlt.github.io/Leeroy-s-portofolio/assets/Leeroy_Mwangi_CV.pdf" download>Download CV</a><a class="btn ghost" href="#projects">View my work</a></div>
+<div class="cta"><button class="btn" id="cvv" type="button">View CV</button><a class="btn ghost" href="/assets/Leeroy_Mwangi_CV.pdf" download>Download CV</a><a class="btn ghost" href="#projects">View my work</a></div>
 <div class="soc"><a href="https://github.com/SaintLT" aria-label="GitHub"><svg class="ic"><use href="#i-gh"/></svg></a><a href="https://www.linkedin.com/in/leeroy-mwangi-39836832a/" aria-label="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a><a href="https://wa.me/254713455066" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a><a href="mailto:leeroymwangi92@gmail.com" aria-label="Email"><svg class="ic"><use href="#i-mail"/></svg></a></div>
 </div><div></div></div></section>
 
@@ -1091,7 +1091,7 @@
   CV PREVIEW MODAL: role=dialog and aria-modal tell assistive tech this is a pop-up.
   The iframe src is filled in by JS when it opens.
 -->
-<div id="cvm" role="dialog" aria-modal="true" aria-label="CV preview"><div class="cvbox"><div class="cvbar"><b>Leeroy Mwangi – CV</b><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><a class="btn" href="https://saintlt.github.io/Leeroy-Portofolio/assets/Leeroy_Mwangi_CV.pdf" download>Download</a><a class="btn ghost" href="https://saintlt.github.io/Leeroy-Portofolio/assets/Leeroy_Mwangi_CV.pdf" target="_blank" rel="noopener">Open in new tab</a><button id="cvx" type="button" aria-label="Close CV preview">✕</button></span></div><p class="cvnote">Preview not showing on your device? Use “Open in new tab”.</p><iframe id="cvf" title="CV preview"></iframe></div></div>
+<div id="cvm" role="dialog" aria-modal="true" aria-label="CV preview"><div class="cvbox"><div class="cvbar"><b>Leeroy Mwangi – CV</b><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><a class="btn" href="/assets/Leeroy_Mwangi_CV.pdf" download>Download</a><a class="btn ghost" href="/assets/Leeroy_Mwangi_CV.pdf" target="_blank" rel="noopener">Open in new tab</a><button id="cvx" type="button" aria-label="Close CV preview">✕</button></span></div><p class="cvnote">Preview not showing on your device? Use “Open in new tab”.</p><iframe id="cvf" title="CV preview"></iframe></div></div>
 <footer>© Leeroy Mwangi</footer>
 
 <!--
@@ -1238,7 +1238,7 @@
         // close() reverses that and returns focus to the button that opened it. Esc and clicking
         // the backdrop also close it, which is good keyboard accessibility.
         {
-            const m = $('#cvm'), f = $('#cvf'), cv = 'https://saintlt.github.io/Leeroy-Portofolio/assets/Leeroy_Mwangi_CV.pdf';
+            const m = $('#cvm'), f = $('#cvf'), cv = '/assets/Leeroy_Mwangi_CV.pdf';
             let opener = null;
             const open = () => { if (navigator.pdfViewerEnabled === false || matchMedia('(pointer:coarse)').matches) {
                 window.open(cv, '_blank', 'noopener');
