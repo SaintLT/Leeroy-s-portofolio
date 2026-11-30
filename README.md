@@ -30,6 +30,7 @@ Home · About · Skills · Projects · Experience · Contact
 ```
 Leeroy-Portofolio/
 ├── index.html                  # the whole site: HTML, CSS and JS in one annotated file
+├── favicon.svg                 # browser-tab favicon
 ├── images/
 │   └── profile1.jpg            # profile photo shown in the About section
 └── assets/
