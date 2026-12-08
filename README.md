@@ -1,8 +1,10 @@
 # Leeroy Mwangi – Portfolio
 
-Personal portfolio of **Leeroy Mwangi**, a Computer Science student and software developer working across software engineering, networking, Linux and cybersecurity.
+Personal portfolio of **Leeroy Mwangi**, a software developer working across software engineering, networking, Linux and cybersecurity.
 
 **Live site:** https://leeroy-portofolio.vercel.app/
+
+**Repository:** https://github.com/SaintLT/Leeroy-s-portofolio
 
 ## Features
 
@@ -28,7 +30,7 @@ Home · About · Skills · Projects · Experience · Contact
 ## Project structure
 
 ```
-Leeroy-Portofolio/
+Leeroy-s-portofolio/
 ├── index.html                  # the whole site: HTML, CSS and JS in one annotated file
 ├── favicon.svg                 # browser-tab favicon
 ├── images/
